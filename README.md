@@ -1,6 +1,6 @@
 # Hi, I'm Santiago 👋
 
-### Software Engineer | JavaScript, Vue, Cloud, Infrastructure
+### Software Engineer | JavaScript, Vue, Nuxt, Cloud, Infrastructure
 
 I build fast, scalable systems across frontend, backend, and cloud infrastructure.  
 My background spans software engineering, networking, and cybersecurity, which lets me design solutions end to end, from architecture to deployment.
