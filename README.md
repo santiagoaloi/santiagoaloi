@@ -86,10 +86,10 @@ My inbox is always open to discuss new opportunities
 
 # 🥇 Sponsorship
 
-If you happen to find my work beneficial,you can show your support
-[ by sponsoring me](https://github.com/sponsors/santiagoaloi)
+If you happen to find my work beneficial, you can show your support
+[by sponsoring me](https://buymeacoffee.com/santiagoaloi)
 
-[![buymeacoffee](https://img.shields.io/badge/buymeacoffee-2d333b?style=flat&logo=buymeacoffee&logoColor=white)](https://www.buymeacoffee.com/santiagoald) 
+[![buymeacoffee](https://img.shields.io/badge/buymeacoffee-2d333b?style=flat&logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/santiagoaloi) 
 
 
 
